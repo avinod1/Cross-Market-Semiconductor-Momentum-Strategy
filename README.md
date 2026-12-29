@@ -5,3 +5,7 @@ Developed a modular dual-momentum backtesting framework in Python modeling relat
 
 Modeled cross-market execution dynamics and integrated USD/KRW FX conversions over a 10-year
 period.
+
+<p align="center">
+  <img src="Market Momentum.png" alt="Project screenshot" width="500">
+</p>
